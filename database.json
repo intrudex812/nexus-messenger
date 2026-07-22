@@ -1,0 +1,1100 @@
+{
+  "registeredUsers": {
+    "intrudex": {
+      "password": "Ogohen_812812%",
+      "displayName": "intrudex",
+      "bio": "",
+      "contacts": [
+        "test"
+      ],
+      "activeChats": [
+        "test",
+        "admin",
+        "⠀",
+        "alisikssswq",
+        "wciatred",
+        "shluhi",
+        "porno"
+      ],
+      "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+      "unread": {
+        "test": 0,
+        "shluhi": 0,
+        "admin": 0,
+        "alisikssswq": 0,
+        "wciatred": 0,
+        "⠀": 0,
+        "porno": 0
+      }
+    },
+    "test": {
+      "password": "123",
+      "displayName": "zxc",
+      "bio": "",
+      "contacts": [
+        "intrudex"
+      ],
+      "activeChats": [
+        "intrudex"
+      ],
+      "avatar": "/uploads/avatar_test_1784665023855.jpg",
+      "unread": {
+        "intrudex": 0
+      }
+    },
+    "admin": {
+      "password": "zxcvbnM21!",
+      "displayName": "admin",
+      "bio": "",
+      "contacts": [],
+      "activeChats": [
+        "intrudex"
+      ]
+    },
+    "⠀": {
+      "password": "zxcvbnM21",
+      "displayName": "⠀",
+      "bio": "null",
+      "contacts": [
+        "intrudex"
+      ],
+      "activeChats": [
+        "intrudex"
+      ]
+    },
+    "alisikssswq": {
+      "password": "alisiksss18",
+      "displayName": "алиса",
+      "bio": "",
+      "contacts": [],
+      "activeChats": [
+        "intrudex"
+      ],
+      "avatar": null
+    },
+    "wciatred": {
+      "password": "178дщч09",
+      "displayName": "'xewqkdzv 'bldve",
+      "bio": "",
+      "contacts": [],
+      "activeChats": [
+        "intrudex"
+      ],
+      "avatar": null
+    },
+    "shluhi": {
+      "password": "178lox09",
+      "displayName": "ебля",
+      "bio": "",
+      "contacts": [
+        "intrudex"
+      ],
+      "activeChats": [
+        "intrudex"
+      ],
+      "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+    },
+    "porno": {
+      "password": "porno",
+      "displayName": "порнуха меня зовут",
+      "bio": "",
+      "contacts": [],
+      "activeChats": [
+        "intrudex"
+      ],
+      "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+      "unread": {
+        "intrudex": 0
+      }
+    }
+  },
+  "chatHistory": {
+    "intrudex_test": [
+      {
+        "from": "test",
+        "text": "dsf"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784663749328_814.jpg",
+        "type": "image"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784663756276_27.gif",
+        "type": "image"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784663760995_379.jpg",
+        "type": "image"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784663764946_961.jpg",
+        "type": "image"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784663827005_431.jpg",
+        "type": "image"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784663876206_266.jpg",
+        "type": "image"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784664511222_619.gif",
+        "type": "image"
+      },
+      {
+        "from": "test",
+        "text": "🎤 Голосовое сообщение",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "🎤 Голосовое сообщение",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "🎤 Голосовое сообщение",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "🎤 Голосовое сообщение",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "🎤 Голосовое сообщение",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784667494134_491.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784667817283_90.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784668456400_785.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "📹 Кружочек",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784669790356_515.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784669807878_410.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "ау",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784677810204_689.webm",
+        "type": "video",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784677823312_203.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784677896799_152.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784678734956_95.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678794347_633.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678820565_97.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678826180_251.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678845486_977.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678859631_402.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678869246_794.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678929249_424.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784678948997_890.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784679387667_672.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784679534784_859.mp4",
+        "type": "video",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "test",
+        "text": "/uploads/1784679693832_132.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg"
+      },
+      {
+        "id": "1784682817578_m87ar6d9d",
+        "from": "test",
+        "text": "член",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682829766_rkm1gg2f3",
+        "from": "intrudex",
+        "text": "ыс",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682830402_792jwatmv",
+        "from": "intrudex",
+        "text": "ячс",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682830961_83kfr4xcw",
+        "from": "intrudex",
+        "text": "м",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682836154_syskfql59",
+        "from": "intrudex",
+        "text": "ватафакк",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682844791_6tf3w1k2g",
+        "from": "intrudex",
+        "text": "проыва",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682860007_f8xwpuil0",
+        "from": "intrudex",
+        "text": "123",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682863429_4e7gb3kdb",
+        "from": "intrudex",
+        "text": "фыва",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682872745_2nvrtwntd",
+        "from": "test",
+        "text": "йцуй ывмыва ф",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682872947_caxubuemv",
+        "from": "test",
+        "text": "ыа",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873111_6gfrn51t9",
+        "from": "test",
+        "text": "ыв",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873231_3jtoq0opl",
+        "from": "test",
+        "text": "аф",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873375_pnlacav69",
+        "from": "test",
+        "text": "ыва",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873519_zk1hc5sv1",
+        "from": "test",
+        "text": "ф",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873662_5xh8x9cdu",
+        "from": "test",
+        "text": "ыв а",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873814_jy7jaqheo",
+        "from": "test",
+        "text": "фыв",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682873955_3fn5hd4ac",
+        "from": "test",
+        "text": "а",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {
+          "🔥": [
+            "intrudex"
+          ]
+        }
+      },
+      {
+        "id": "1784682874079_lp3259zj3",
+        "from": "test",
+        "text": "фыв",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682874231_ks2vwjkye",
+        "from": "test",
+        "text": "а фы",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682874524_ksylaqays",
+        "from": "test",
+        "text": "фы",
+        "type": "text",
+        "avatar": "/uploads/avatar_test_1784665023855.jpg",
+        "reactions": {}
+      }
+    ],
+    "admin_intrudex": [
+      {
+        "from": "intrudex",
+        "text": "ау"
+      },
+      {
+        "from": "admin",
+        "text": "/uploads/1784663855280_757.jpg",
+        "type": "image"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784667999024_180.mp4",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      }
+    ],
+    "intrudex_⠀": [
+      {
+        "from": "⠀",
+        "text": "lol",
+        "type": "text"
+      }
+    ],
+    "alisikssswq_intrudex": [
+      {
+        "from": "alisikssswq",
+        "text": "прив ",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "о",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "приветик",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "ну как те",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "alisikssswq",
+        "text": "ниче так ",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "запиши гс",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "alisikssswq",
+        "text": "/uploads/1784668042876_25.webm",
+        "type": "audio",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "у тебя 0.00?",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "alisikssswq",
+        "text": "а где звук ",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "а да",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "вот я сейчас это исправляю",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784668069458_896.gif",
+        "type": "image",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "alisikssswq",
+        "text": "мило ",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "будешь пользоваться?",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      }
+    ],
+    "intrudex_wciatred": [
+      {
+        "from": "wciatred",
+        "text": "где аву",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "wciatred",
+        "text": "ставить",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "слева",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "три полоски",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "там мой профиль",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "а",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "не работает",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "он не работает, да",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "заебись",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "так жди немонго",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "гс тоже",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "че гс",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784679849775_776.webm",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "не рабоает",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "вот это с пк",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "а ща я те с мобилы покажу",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784679921094_27.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "ЧТО ЗА ХУЙНЯ",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "ХАХХАХАХАХАХАХАХВХВХАХВХАХВХАВХАХВХА",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784679948777_860.m4a",
+        "type": "audio",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "ВХАХВАХВХАХВХАХВХАХВХАВХАХВ",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "не",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "какая-то красная полоса у меня пошла",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "бля, столько ща фиксить",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "ищи еще баги",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "список пиши",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "/uploads/1784679991320_639.png",
+        "type": "image",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "услышал",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "не",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "wciatred",
+        "text": "я спать",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "реакции надо будет добавить",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "/uploads/1784680042818_265.jpg",
+        "type": "image",
+        "avatar": null
+      },
+      {
+        "from": "wciatred",
+        "text": "ляля",
+        "type": "text",
+        "avatar": null
+      },
+      {
+        "from": "intrudex",
+        "text": "выключи его нахуй",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "wciatred",
+        "text": "кого",
+        "type": "text",
+        "avatar": null
+      }
+    ],
+    "intrudex_shluhi": [
+      {
+        "from": "shluhi",
+        "text": "ya",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "понял",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "как те мой ник?",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784680797103_322.jpg",
+        "type": "image",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784680806331_44.gif",
+        "type": "image",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "/uploads/1784680807207_293.png",
+        "type": "image",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "/uploads/1784680812753_499.png",
+        "type": "image",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "TRtNJh4eu1E8g9PqeGYynkABScoB7RaaXa",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "расшифровка",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "крипту сюда кидать",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "shluhi",
+        "text": "мне",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "shluhi",
+        "text": "TRtNJh4eu1E8g9PqeGYynkABScoB7RaaXa",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "не",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "на молочку",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "shluhi",
+        "text": "седны",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "shluhi",
+        "text": "еще котлы себе нашел",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "shluhi",
+        "text": "/uploads/1784680957324_842.png",
+        "type": "image",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "нахуя",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "котлы",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "долбаеб",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "я давно хотел себе",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "мои вот спиздили",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "касио",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "shluhi",
+        "text": "как",
+        "type": "text",
+        "avatar": "/uploads/avatar_shluhi_1784680741239.jpg"
+      },
+      {
+        "from": "intrudex",
+        "text": "да я ебу",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      },
+      {
+        "from": "intrudex",
+        "text": "они пропали куда-то",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png"
+      }
+    ],
+    "intrudex_porno": [
+      {
+        "id": "1784682989960_eyakx7ptu",
+        "from": "porno",
+        "text": "ну",
+        "type": "text",
+        "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+        "reactions": {}
+      },
+      {
+        "id": "1784682998189_5rstplpzu",
+        "from": "intrudex",
+        "text": "с твоей мамой",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784682998557_bv3mbmlva",
+        "from": "porno",
+        "text": "в чом обнова",
+        "type": "text",
+        "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+        "reactions": {
+          "😂": [
+            "intrudex"
+          ]
+        }
+      },
+      {
+        "id": "1784683000698_t68ub9npv",
+        "from": "intrudex",
+        "text": "долбаеб",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {
+          "🤬": [
+            "porno"
+          ]
+        }
+      },
+      {
+        "id": "1784683013561_f23x7c1ey",
+        "from": "porno",
+        "text": "и все?",
+        "type": "text",
+        "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+        "reactions": {}
+      },
+      {
+        "id": "1784683020773_e76vz1h0l",
+        "from": "intrudex",
+        "text": "перезагрузи",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784683023231_webp8dsvv",
+        "from": "intrudex",
+        "text": "вкладку",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784683028412_tqey4bxhk",
+        "from": "intrudex",
+        "text": "страницу точнее",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784683044682_yi76wpyke",
+        "from": "porno",
+        "text": "ну",
+        "type": "text",
+        "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+        "reactions": {}
+      },
+      {
+        "id": "1784683051760_0027x49u8",
+        "from": "intrudex",
+        "text": "не надо в акк заходить",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784683055317_zgomkmaom",
+        "from": "intrudex",
+        "text": "каждый раз",
+        "type": "text",
+        "avatar": "/uploads/avatar_intrudex_1784665883671.png",
+        "reactions": {}
+      },
+      {
+        "id": "1784683069626_fnehnmyn6",
+        "from": "porno",
+        "text": "/uploads/1784683069626_211.jpeg",
+        "type": "image",
+        "avatar": "/uploads/avatar_porno_1784682972881.jpeg",
+        "reactions": {
+          "🔥": [
+            "intrudex"
+          ]
+        }
+      }
+    ]
+  }
+}
